@@ -1,0 +1,17 @@
+{
+  "name": "keynote-skills",
+  "version": "0.1.0",
+  "description": "Four composable skills for planning, scripting, designing, and delivering outstanding keynote presentations.",
+  "author": {
+    "name": "philister16"
+  },
+  "homepage": "https://github.com/philister16/keynote-skills",
+  "license": "MIT",
+  "keywords": [
+    "keynote",
+    "presentation",
+    "storytelling",
+    "slides",
+    "public-speaking"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "keynote-skills",
+  "owner": {
+    "name": "philister16",
+    "url": "https://github.com/philister16"
+  },
+  "description": "A marketplace for the keynote-skills plugin: four composable skills for planning, scripting, designing, and delivering keynotes.",
+  "plugins": [
+    {
+      "name": "keynote-skills",
+      "source": "./",
+      "description": "Four composable skills for planning, scripting, designing, and delivering outstanding keynote presentations.",
+      "version": "0.1.0",
+      "category": "writing",
+      "tags": ["keynote", "presentation", "storytelling", "slides", "public-speaking"]
+    }
+  ]
+}
